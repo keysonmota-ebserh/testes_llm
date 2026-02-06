@@ -1,0 +1,15 @@
+ai-edge-litert==2.1.2
+ipykernel
+ipywidgets
+torch 
+ollama
+transformers
+bitsandbytes
+accelerate
+ctransformers
+llama-cpp-python==0.2.90
+#powershell -ExecutionPolicy ByPass -c "irm https://hf.co/cli/install.ps1 | iex"
+#pip install llama-cpp-python=0.2.90 --prefer-binary --upgrade
+#pip install llama_cpp_python-0.2.90-cp311-cp311-win_amd64.whl
+#pip llama_cpp_python-0.2.90-cp311-cp311-linux_x86_64.whl
+#pip install llama_cpp_python-0.2.90-cp311-cp311-win_amd64.whl
